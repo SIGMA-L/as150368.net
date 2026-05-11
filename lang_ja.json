@@ -1,0 +1,53 @@
+{
+  "lang": "ja",
+  "lang_switch_label": "English",
+  "lang_switch_target": "en",
+
+  "nav_about": "概要",
+  "nav_network": "ネットワーク",
+  "nav_projects": "プロジェクト",
+  "nav_contact": "お問い合わせ",
+
+  "status_pill": "ネットワーク稼働中",
+
+  "hero_tagline": "研究および商用ネットワーク。",
+  "hero_desc": "AS150368 — KLNetworkが運営する、研究および商用目的のネットワークです。",
+
+  "stat_prefixes": "アナウンス中プレフィックス",
+  "stat_ix": "インターネットエクスチェンジ",
+  "stat_dc": "データセンター",
+
+  "section_about": "概要",
+  "about_text": "KLNetworkは研究および商用目的で運営される自律システムです。新潟県を拠点とし、東京にも拠点を持ちます。",
+
+  "section_prefixes": "アナウンス中プレフィックス",
+  "section_ix": "インターネットエクスチェンジ",
+  "section_dc": "データセンター",
+  "section_pops": "接続拠点",
+  "section_projects": "プロジェクト",
+  "section_contact": "お問い合わせ",
+  "section_links": "外部リンク",
+
+  "btn_refresh": "更新",
+
+  "th_prefix": "プレフィックス",
+  "th_description": "説明",
+  "th_status": "ステータス",
+  "th_exchange": "エクスチェンジ",
+  "th_speed": "速度",
+  "th_location": "場所",
+  "th_ipv6": "IPv6",
+
+  "loading_prefixes": "RIPE Stat から読み込み中\u2026",
+  "loading_ix": "PeeringDB から読み込み中\u2026",
+  "loading_dc": "PeeringDB から読み込み中\u2026",
+
+  "contact_abuse": "不正利用",
+  "contact_sales": "営業",
+  "contact_other": "その他",
+
+  "project_sayama_desc": "Minecraftのゲーム世界に架空の都市「狭山県」を作るプロジェクト。KLNetworkがサーバーインフラを提供しています。",
+  "project_mcix_desc": "Minecraftバドミントンを含むeスポーツ競技システムの開発。",
+
+  "footer_copy": "\u00a9 2024 KLNetwork All Rights Reserved."
+}

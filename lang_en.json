@@ -1,0 +1,53 @@
+{
+  "lang": "en",
+  "lang_switch_label": "日本語",
+  "lang_switch_target": "ja",
+
+  "nav_about": "About",
+  "nav_network": "Network",
+  "nav_projects": "Projects",
+  "nav_contact": "Contact",
+
+  "status_pill": "Network operational",
+
+  "hero_tagline": "Research and commercial network.",
+  "hero_desc": "AS150368 — A network maintained by KLNetwork, used for research and commercial purposes.",
+
+  "stat_prefixes": "Announced prefixes",
+  "stat_ix": "Internet exchanges",
+  "stat_dc": "Data centers",
+
+  "section_about": "About",
+  "about_text": "KLNetwork is an autonomous system operated for research and commercial purposes. The network is operated from Niigata, Japan with presence in Tokyo.",
+
+  "section_prefixes": "Announced prefixes",
+  "section_ix": "Internet exchanges",
+  "section_dc": "Data centers",
+  "section_pops": "Points of presence",
+  "section_projects": "Projects",
+  "section_contact": "Contact",
+  "section_links": "External links",
+
+  "btn_refresh": "refresh",
+
+  "th_prefix": "Prefix",
+  "th_description": "Description",
+  "th_status": "Status",
+  "th_exchange": "Exchange",
+  "th_speed": "Speed",
+  "th_location": "Location",
+  "th_ipv6": "IPv6",
+
+  "loading_prefixes": "Loading from RIPE Stat\u2026",
+  "loading_ix": "Loading from PeeringDB\u2026",
+  "loading_dc": "Loading from PeeringDB\u2026",
+
+  "contact_abuse": "Abuse",
+  "contact_sales": "Sales",
+  "contact_other": "Other",
+
+  "project_sayama_desc": "Fictional city project in Minecraft — KLNetwork provides server infrastructure.",
+  "project_mcix_desc": "E-sports competition systems including Minecraft badminton.",
+
+  "footer_copy": "\u00a9 2024 KLNetwork All Rights Reserved."
+}
